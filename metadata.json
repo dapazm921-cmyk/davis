@@ -1,0 +1,6 @@
+{
+  "name": "NeuroTrilhas",
+  "description": "Não perca mais tempo! Baixe agora atividades especiais para estimular o foco e a concentração do seu filho! Desafios lúdicos para foco, memória, raciocínio e autonomia longe das telas.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
